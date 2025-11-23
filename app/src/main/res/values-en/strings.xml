@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APP Quadratic equation</string>
+    <string name="a">ax²</string>
+    <string name="b">bx</string>
+    <string name="c">c</string>
+    <string name="delta">Δ = </string>
+    <string name="r1">root1 = </string>
+    <string name="r2">root2 = </string>
+    <string name="calcular">Calculate</string>
+    <string name="preencher_a">Fill a</string>
+    <string name="preencher_b">Fill b</string>
+    <string name="preencher_c">Fill c</string>
+    <string name="equacaoNao2Grau">This equation is not quadratic!</string>
+</resources>

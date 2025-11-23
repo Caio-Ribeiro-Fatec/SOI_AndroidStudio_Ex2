@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APP Equação do 2º grau</string>
+    <string name="a">ax²</string>
+    <string name="b">bx</string>
+    <string name="c">c</string>
+    <string name="delta">Δ = </string>
+    <string name="r1">raiz1 = </string>
+    <string name="r2">raiz2 = </string>
+    <string name="calcular">Calcular</string>
+    <string name="preencher_a">Preencher a</string>
+    <string name="preencher_b">Preencher b</string>
+    <string name="preencher_c">Preencher c</string>
+    <string name="equacaoNao2Grau">Essa equação não é do 2º grau!</string>
+</resources>
